@@ -55,7 +55,7 @@
 //                               index.html's scripts
 //   cssOrder(sources, facts)    the source CSS files in the order index.html's stylesheets and their @imports reach them
 //   firstLoadOf(tree, facts, textOf)
-//                               the files a first load fetches (see the Load block below), the files its
+//                               the files a first load of index.html fetches (see the Load block below), the files its
 //                               literal import() calls fetch later, and the references of each naming no file of app/
 //   sourceUrls(sources)         every absolute http(s)/ws(s) URL the source files name, each with the files naming it
 //   canonicalJson(value)        JSON with sorted keys and no spaces: one spelling per value
